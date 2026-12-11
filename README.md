@@ -1,4 +1,4 @@
-# Project Ernevil
+# Ernevil
 
 Ernevil is an open-source monitoring platform for managing and monitoring multiple computers across a LAN, with future cloud support planned. Agents automatically register by sending system information to the server, which discovers, tracks, and persists them for centralized management.
 
